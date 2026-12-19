@@ -1,0 +1,6 @@
+{
+  "name": "SriLanka.lk",
+  "description": "Complete bilingual digital encyclopedia and tourism portal for Sri Lanka covering history, geography, all 9 provinces and 25 districts, destinations, culture, cuisine, wildlife, economy, and education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
